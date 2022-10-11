@@ -5,6 +5,7 @@ Please use the following format for every commit message in this repository:
 `<type>(<scope>): <subject>`
 
 > use **type** from the following:
+> * `build` : Build related changes (eg: npm related/ adding external dependencies)
 > * `chore` : A code change that external user won't see (eg: change to .gitignore file or .prettierrc file)
 > * `feat` : A new feature
 > * `fix` : A bug fix
