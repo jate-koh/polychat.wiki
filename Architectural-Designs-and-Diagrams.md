@@ -1,5 +1,6 @@
 On this page, we keep all of our architectural designs of our software:
 
+# Structural Design
 ## Component Diagram
 ![component diagram](https://user-images.githubusercontent.com/68505570/206864001-24f2a178-4f3b-4ed0-a62f-c173296c13f5.svg)
 > Designed using Lucidchart,
