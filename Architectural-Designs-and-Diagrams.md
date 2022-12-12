@@ -4,8 +4,7 @@ On this page, we keep all of the architectural designs of our software:
 ## Component Diagram
 ![component diagram](https://user-images.githubusercontent.com/68505570/206864001-24f2a178-4f3b-4ed0-a62f-c173296c13f5.svg)
 
-Designed using Lucidchart
-For full detailed design: refer to these links 
+Designed using Lucidchart. For full detailed design: refer to these links 
 > - [Github Image View](https://user-images.githubusercontent.com/68505570/206864001-24f2a178-4f3b-4ed0-a62f-c173296c13f5.svg)
 > - [Our Lucidchart Design page](https://lucid.app/lucidchart/2025de99-daa9-4231-ac99-7032e99373f2/edit?viewport_loc=-3817%2C-1590%2C4106%2C3696%2CuB2.o6ZVb58l&invitationId=inv_82fa09c1-9144-4766-8cc7-7fdcc39ad366) (Required Lucid App Account)
 
@@ -33,9 +32,12 @@ For full detailed design: refer to these links
 
 ### Assistance
 ![View Assistance](https://user-images.githubusercontent.com/68505570/207003031-763fd1e9-ea20-4776-9505-805b8aa1f5b6.png)
-![Appoint Assistance](https://user-images.githubusercontent.com/68505570/207002875-98dff63d-038f-46c0-a676-a2ec01d8dad9.png)
+![Appoint Assistance](https://user-images.githubusercontent.com/68505570/207016144-299b08d1-09fa-42e3-836e-94541eb1b5a0.png)
 
-Also designed using Lucidchart
-For full detailed design: refer to these links 
+### Emergency
+![Emergency Alert](https://user-images.githubusercontent.com/68505570/207016283-a006366e-ea24-4f95-bbbb-2f85bcefaa25.png)
+
+
+Also designed using Lucidchart. For full detailed design: refer to these links 
 > - [Lucidchart Design page](https://lucid.app/lucidchart/2025de99-daa9-4231-ac99-7032e99373f2/edit?viewport_loc=4208%2C-101%2C3078%2C2600%2CHHBSQfjzMOk_&invitationId=inv_82fa09c1-9144-4766-8cc7-7fdcc39ad366) (Required Lucid App Account)
 
