@@ -3,5 +3,32 @@ On this page, we keep all of our architectural designs of our software:
 # Structural Design
 ## Component Diagram
 ![component diagram](https://user-images.githubusercontent.com/68505570/206864001-24f2a178-4f3b-4ed0-a62f-c173296c13f5.svg)
-> Designed using Lucidchart,
-> For full designed: refer to this [link](https://lucid.app/lucidchart/2025de99-daa9-4231-ac99-7032e99373f2/edit?viewport_loc=-3514%2C-919%2C6279%2C2607%2CuB2.o6ZVb58l&invitationId=inv_82fa09c1-9144-4766-8cc7-7fdcc39ad366)
+ 
+Designed using Lucidchart
+For full detailed design: refer to these links 
+> - [Github Image View](https://user-images.githubusercontent.com/68505570/206864001-24f2a178-4f3b-4ed0-a62f-c173296c13f5.svg)
+> - [Our Lucidchart Design page](https://lucid.app/lucidchart/2025de99-daa9-4231-ac99-7032e99373f2/edit?viewport_loc=-3514%2C-919%2C6279%2C2607%2CuB2.o6ZVb58l&invitationId=inv_82fa09c1-9144-4766-8cc7-7fdcc39ad366) (Required Lucid App Account)
+
+# Behavior Design
+## Sequence Diagram
+### Login & Registration
+![Login](https://user-images.githubusercontent.com/68505570/207002521-29533331-c53b-4398-9fff-51aeaacce5bc.png)
+![Registration](https://user-images.githubusercontent.com/68505570/207002532-b740b3f0-314f-4c5b-a3e6-7a4919b85850.png)
+
+### Friend
+![View Friend List](https://user-images.githubusercontent.com/68505570/207002614-c2424b9a-cefb-4fb8-9651-5cf212dc7cbb.png)
+![Friend Request](https://user-images.githubusercontent.com/68505570/207002652-213570c0-e5e4-4ae8-a81b-d3b0a2463c2e.png)
+
+### Chat
+![View Chat Channel](https://user-images.githubusercontent.com/68505570/207002727-270e29f9-2d24-4e1b-80d5-c97b62ad5120.png)
+![View Message History](https://user-images.githubusercontent.com/68505570/207002994-1b853541-9389-4951-af5f-f361c39ee5cc.png)
+![Send Message](https://user-images.githubusercontent.com/68505570/207002777-84535ff1-b5f3-43fa-8fa7-1f2930d50498.png)
+
+### Assistance
+![View Assistance](https://user-images.githubusercontent.com/68505570/207003031-763fd1e9-ea20-4776-9505-805b8aa1f5b6.png)
+![Appoint Assistance](https://user-images.githubusercontent.com/68505570/207002875-98dff63d-038f-46c0-a676-a2ec01d8dad9.png)
+
+Also designed using Lucidchart
+For full detailed design: refer to these links 
+> - [Lucidchart Design page](https://lucid.app/lucidchart/2025de99-daa9-4231-ac99-7032e99373f2/edit?viewport_loc=4208%2C-101%2C3078%2C2600%2CHHBSQfjzMOk_&invitationId=inv_82fa09c1-9144-4766-8cc7-7fdcc39ad366) (Required Lucid App Account)
+
