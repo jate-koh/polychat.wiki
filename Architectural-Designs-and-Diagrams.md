@@ -1,13 +1,20 @@
-On this page, we keep all of our architectural designs of our software:
+On this page, we keep all of the architectural designs of our software:
 
 # Structural Design
 ## Component Diagram
 ![component diagram](https://user-images.githubusercontent.com/68505570/206864001-24f2a178-4f3b-4ed0-a62f-c173296c13f5.svg)
- 
+
 Designed using Lucidchart
 For full detailed design: refer to these links 
 > - [Github Image View](https://user-images.githubusercontent.com/68505570/206864001-24f2a178-4f3b-4ed0-a62f-c173296c13f5.svg)
-> - [Our Lucidchart Design page](https://lucid.app/lucidchart/2025de99-daa9-4231-ac99-7032e99373f2/edit?viewport_loc=-3514%2C-919%2C6279%2C2607%2CuB2.o6ZVb58l&invitationId=inv_82fa09c1-9144-4766-8cc7-7fdcc39ad366) (Required Lucid App Account)
+> - [Our Lucidchart Design page](https://lucid.app/lucidchart/2025de99-daa9-4231-ac99-7032e99373f2/edit?viewport_loc=-3817%2C-1590%2C4106%2C3696%2CuB2.o6ZVb58l&invitationId=inv_82fa09c1-9144-4766-8cc7-7fdcc39ad366) (Required Lucid App Account)
+
+## Navigation Map
+![Navigation map bg](https://user-images.githubusercontent.com/68505570/207003860-0a069115-ef31-4faa-b0d1-dca78229773c.png)
+Designed using Lucidchart
+For full detailed design: refer to these links 
+> - [Github Image View](https://user-images.githubusercontent.com/68505570/207003860-0a069115-ef31-4faa-b0d1-dca78229773c.png)
+> - [Our Lucidchart Design page](https://lucid.app/lucidchart/2025de99-daa9-4231-ac99-7032e99373f2/edit?viewport_loc=-1766%2C449%2C4478%2C4031%2CtKBSVK5LHihs&invitationId=inv_82fa09c1-9144-4766-8cc7-7fdcc39ad366) (Required Lucid App Account)
 
 # Behavior Design
 ## Sequence Diagram
