@@ -2,7 +2,7 @@ On this page, we keep all of the architectural designs of our software:
 
 # Structural Designs
 ## Component Diagram
-![component diagram](https://user-images.githubusercontent.com/68505570/206864001-24f2a178-4f3b-4ed0-a62f-c173296c13f5.svg)
+![component diagram v2](https://user-images.githubusercontent.com/68505570/207087462-f7a2ee82-1272-4392-a1c8-491e272453a8.svg)
 
 Designed using Lucidchart. For full detailed design: refer to these links 
 > - [Github Image View](https://user-images.githubusercontent.com/68505570/206864001-24f2a178-4f3b-4ed0-a62f-c173296c13f5.svg)
