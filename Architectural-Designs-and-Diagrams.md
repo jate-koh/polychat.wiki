@@ -1,8 +1,12 @@
 On this page, we keep all of the architectural designs of our software:
 
 # Structural Designs
+## Component Diagram (Low-scope)
+![Low-scope Component](https://user-images.githubusercontent.com/68505570/207776740-d8711f0f-9ff6-447e-b53d-947fdc6013de.png)
+
 ## Component Diagram
-![component diagram v2](https://user-images.githubusercontent.com/68505570/207087462-f7a2ee82-1272-4392-a1c8-491e272453a8.svg)
+![component diagram v3](https://user-images.githubusercontent.com/68505570/207776654-c2d2fbb7-79ff-4dbc-a1f0-42331a516cfd.svg)
+
 
 Designed using Lucidchart. For full detailed design: refer to these links 
 > - [Github Image View](https://user-images.githubusercontent.com/68505570/206864001-24f2a178-4f3b-4ed0-a62f-c173296c13f5.svg)
